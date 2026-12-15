@@ -1,0 +1,17 @@
+{
+  "name": "Portal MTBT — Blood Transfusion",
+  "short_name": "Portal MTBT",
+  "description": "Portal ulang kaji MTBT 2114 dan MTBT 2193: bahan kuliah, latihan, ujian dalam talian dan kemajuan.",
+  "lang": "ms",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#2a0610",
+  "theme_color": "#8f1027",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
